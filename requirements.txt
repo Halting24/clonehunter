@@ -1,0 +1,2 @@
+# only dependency: pretty terminal output + HTML is stdlib
+rich>=13.0
